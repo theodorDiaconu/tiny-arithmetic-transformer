@@ -2,13 +2,13 @@
 
 # Tiny Arithmetic Transformer
 
-**39,511 parameters · 307 KB · 6,955/6,955 exact matches**
+**307 KB · CPU and CUDA · 6,955/6,955 exact matches**
 
 What happens if you give a tiny transformer a hundred 9s and ask it to cube them?
 
 **It gets all 300 digits right.**
 
-Meet P5, a recurrent transformer that does arithmetic on your CPU or GPU. It runs offline, takes an expression as text and writes the answer without calling an external calculator.
+Meet **P5**, a self-contained, 39,511-parameter recurrent transformer. At inference time, P5 does all the arithmetic inside the neural network, without an external calculator, arithmetic lookup tables, or a symbolic interpreter. It runs offline on your CPU or GPU.
 
 [Run it](#try-it) · [Check the 300 digits](#the-100-digit-challenge) · [Try to break it](#try-to-break-it) · [See what the score means](#what-the-score-means)
 
